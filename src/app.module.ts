@@ -5,6 +5,7 @@ import { AuthGuard } from './auth/auth.guard';
 import { CategoriesModule } from './categories/categories.module';
 import { ConfigModule } from '@nestjs/config';
 import { DbModule } from './db/db.module';
+import { ProductsModule } from './products/products.module';
 
 @Module({
   imports: [
@@ -15,6 +16,7 @@ import { DbModule } from './db/db.module';
     AuthModule,
     CategoriesModule,
     DbModule,
+    ProductsModule,
   ],
   controllers: [],
   providers: [
