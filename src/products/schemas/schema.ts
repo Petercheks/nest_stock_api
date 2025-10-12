@@ -8,6 +8,8 @@ import {
 } from 'drizzle-orm/pg-core';
 import { categories } from 'src/categories/schemas/schema';
 
+export { categories } from 'src/categories/schemas/schema';
+
 export const products = pgTable('products', {
   id: uuid('id').primaryKey().defaultRandom(),
   category_id: uuid('category_id')
